@@ -1,0 +1,21 @@
+Product Model,Serial Range,Service Date,Symptom Description,Repair/Fix Information
+Model-X100,X100-001-X100-050,2026-01-05,Device will not start and has no power,Replaced power board
+Model-X100,X100-051-X100-100,2026-01-12,Power button is not responding,Replaced power switch
+Model-X200,X200-001-X200-050,2026-01-18,Unit has no power and does not turn on,Replaced damaged power board
+Model-X200,X200-051-X200-100,2026-02-02,Device won't start,Checked and repaired power connection
+Model-X100,X100-101-X100-150,2026-02-10,Screen is blank and display is not working,Replaced display panel
+Model-X200,X200-101-X200-150,2026-02-18,Display flickering during operation,Replaced display cable
+Model-X300,X300-001-X300-050,2026-02-25,Screen is completely black,Replaced display module
+Model-X100,X100-151-X100-200,2026-03-03,Device becomes very hot during use,Repaired cooling fan
+Model-X200,X200-151-X200-200,2026-03-10,Unit overheats after running for one hour,Cleaned cooling system
+Model-X300,X300-051-X300-100,2026-03-15,High temperature warning appears,Replaced cooling fan
+Model-X100,X100-201-X100-250,2026-03-22,Battery drains very quickly,Replaced battery
+Model-X200,X200-201-X200-250,2026-04-01,Battery does not hold charge,Replaced battery pack
+Model-X300,X300-101-X300-150,2026-04-08,Device battery charging is not working,Repaired charging circuit
+Model-X100,X100-251-X100-300,2026-04-15,No power when pressing start button,Replaced power board
+Model-X200,X200-251-X200-300,2026-04-22,Power button does not respond,Replaced power switch
+Model-X300,X300-151-X300-200,2026-05-01,Display is blank after startup,Replaced display panel
+Model-X100,X100-301-X100-350,2026-05-08,Unit becomes hot during operation,Repaired cooling fan
+Model-X200,X200-301-X200-350,2026-05-15,Battery drains quickly after charging,Replaced battery
+Model-X300,X300-201-X300-250,2026-05-22,Device has no power,Repaired power connection
+Model-X100,X100-351-X100-400,2026-06-01,Screen flickers continuously,Replaced display cable
